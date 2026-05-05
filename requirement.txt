@@ -1,0 +1,6 @@
+pandas
+Numpy
+Scikit-learn
+Seaborn
+Matplotlib
+mysql.connecto
